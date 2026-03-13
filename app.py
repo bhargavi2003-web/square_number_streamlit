@@ -1,0 +1,8 @@
+import streamlit as st
+st.title("My First streamlit App created by Bhargavi Mushyam")
+st.write("Welcome! This app calculates the square of a number")
+st.header("Select a number")
+number=st.slider("pick a number",0,100,5)
+st.subheader("Result")
+squared_number=number*number
+st.write(f"The square of **{number}** is **{squared_number}**.")
